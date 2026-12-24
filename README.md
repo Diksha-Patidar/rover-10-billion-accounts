@@ -26,13 +26,13 @@ than presenting a single edited conversation.
 | # | Chat | What it was used for | Link / file |
 |---|---|---|---|
 | 1 | ChatGPT — main working session | Assumptions, race condition, DB vs RAM vs Bloom comparison, Bloom sizing, schema, sharding, first draft of the doc and both diagrams | https://chatgpt.com/share/6b2cc5ca-7db8-83ee-9d71-d0e37c3c9078 |
-| 2 | Muse — diagram/doc integration | Integrated diagrams into the markdown, fixed stale-filter and claim-normalization gaps in both diagrams, verified the ChatGPT share link, packaged the repo version | `ai-chat-history/02-muse-diagram-review.md` |
+| 2 | Muse — diagram/doc integration | Integrated diagrams into the markdown, fixed stale-filter and claim-normalization gaps in both diagrams, verified the ChatGPT share link, packaged the repo version | [ai-chat-history/02-muse-diagram-review.md](ai-chat-history/02-muse-diagram-review.md) |
 
 **Appendix**
 
 | # | Chat | What it was used for | Link / file |
 |---|---|---|---|
-| 3 | Muse — short review chat | Challenged the "most checks are free" assumption, verified Bloom sizing (11.98 GB at 1%, 17.97 GB at 0.1%), reviewed diagrams and doc against the problem statement, added scope/assumptions sections and this README index | `ai-chat-history/03-muse-review-appendix.md` |
+| 3 | Muse — short review chat | Challenged the "most checks are free" assumption, verified Bloom sizing (11.98 GB at 1%, 17.97 GB at 0.1%), reviewed diagrams and doc against the problem statement, added scope/assumptions sections and this README index | [ai-chat-history/03-muse-review-appendix.md](ai-chat-history/03-muse-review-appendix.md) |
 
 Exports contain user and assistant messages; system/developer/tool and
 internal messages are excluded, as noted in each export file.
